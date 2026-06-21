@@ -1,0 +1,80 @@
+/* Global styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Updated background: a smooth gradient from black to dark purple */
+    background: linear-gradient(135deg, #000000 0%, #1a001a 100%);
+    color: #fff;
+}
+
+/* Hidden utility class */
+.hidden {
+    display: none;
+}
+
+/* Menu container */
+#menu {
+    background-color: rgba(26, 0, 26, 0.95); /* Dark purple-black with slight transparency */
+    border: 1px solid #800080; /* Purple border */
+    box-shadow: 0 0 10px rgba(128, 0, 128, 0.8);
+    border-radius: 8px;
+    width: 320px;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Heading */
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #e0b3ff; /* Light purple */
+}
+
+/* Form elements */
+select, input[type="range"] {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 8px;
+    border: 1px solid #800080;
+    border-radius: 4px;
+    background-color: #000; /* Keep them black for contrast */
+    color: #fff;
+}
+
+/* Button styles */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #800080;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #993399;
+}
+
+/* Range input label styling */
+label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Response area styling */
+#response {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #e0b3ff;
+}

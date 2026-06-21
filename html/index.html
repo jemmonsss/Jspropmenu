@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prop Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu" class="hidden">
+        <h1>Prop Menu</h1>
+        <div id="mainSection">
+            <select id="categorySelect"></select>
+            <select id="propSelect"></select>
+            <button id="previewBtn">Preview Prop</button>
+            <label>Rotation: <input type="range" id="rotationSlider" min="0" max="360" value="0"></label>
+            <label>Height: <input type="range" id="heightSlider" min="0" max="100" value="50"></label>
+            <button id="setPositionBtn">Set Position</button>
+            <button id="confirmBtn">Confirm Prop</button>
+            <button id="openClearAreaBtn">Clear Area</button>
+            <button id="closeBtn">Close</button>
+            <div id="response"></div>
+        </div>
+        <div id="clearAreaSection" class="hidden">
+            <h2>Clear Area</h2>
+            <label for="clearType">Type:</label>
+            <!-- Only props is available -->
+            <select id="clearType">
+                <option value="props">Props</option>
+            </select>
+            <label for="clearRadius">Radius:</label>
+            <input type="number" id="clearRadius" placeholder="Enter radius" value="50">
+            <button id="clearAreaBtn">Clear Now</button>
+            <button id="backBtn">Back</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
